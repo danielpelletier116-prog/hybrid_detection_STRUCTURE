@@ -1,8 +1,4 @@
-This README.txt file was generated on 2026-11-09 by Daniel Pelletier
-
---------------------
-GENERAL INFORMATION
---------------------
+This README.txt file was generated on 2026-12-08 by Daniel Pelletier
 
 Title of Dataset:
 Scripts and results for the working paper "The program STRUCTURE is good at detecting contemporary hybridization" (working title)
@@ -19,16 +15,8 @@ Information about funding sources that supported the collection of the data:
 The full pipeline was run on the Fir cluster computer of the Digital Research Alliance of Canada.
 Work was supported by funding from NSERC (CGS-M), SFU, and the Maud-Menten Institute.
 
----------------------------
-SHARING/ACCESS INFORMATION
----------------------------
-
 Licenses/restrictions placed on the data:
 These data are available under a CC BY 4.0 license <https://creativecommons.org/licenses/by/4.0/> 
-
-Links to publications that cite or use the data:
-These scripts and results were generated for the working paper "The program STRUCTURE is good at detecting contemporary hybridization",
-to be submitted for review.
 
 Links/relationships to ancillary data sets or software packages:
 Pipeline is designed to be run with the SLURM workload manager: https://slurm.schedmd.com/overview.html
@@ -139,7 +127,7 @@ Results file:
 	pySeeds: Vector containing the seeds for the python simulation step, ordered by simulation replicate number (1-50).
 	simSeeds: Vector containing the seeds for SLiM simulations, ordered by simulation replicate number (1-50).
 
-Reproducibility the full pipeline run that generated the results presented in the paper:
+Reproducibility of the full pipeline run that generated the results presented in the paper:
 Seeds for SLiM simulations are in the "simSeeds" vector object, ordered by simulation replicate number (1-50), which can
 	be read in R by loading the	23.fullResults_2026-10-30.Rdata file. 
 Seeds for python simulations are in the "pySeeds" vector object, ordered by simulation replicate number (1-50), which can
