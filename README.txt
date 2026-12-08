@@ -28,9 +28,6 @@ Simulations and processing of simulated data use the following software and pack
 	-R v4.4.0: https://cran.r-project.org/bin/windows/base/old/4.4.0/
 	-hierfstat R package: https://cran.r-project.org/web/packages/hierfstat/index.html
 
-Recommended citation for this dataset: 
-To be updated upon dataset archiving in a public repository.
-
 ---------------------
 DATA & FILE OVERVIEW
 ---------------------
